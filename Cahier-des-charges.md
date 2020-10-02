@@ -14,7 +14,7 @@ _todo_
 * Une page de settings, afin de modifier le profile de la personne
 * Une page de login
 ### Supplémentaires
-* Ajout d'une description de la personne pour ne pas se focaliser que sur l'image pour le choix de sa prochaine proie
+* Ajout d'une description de la personne pour ne pas se focaliser que sur l'image lors le choix de sa prochaine proie
 * Plusieurs photos pour le profile dans la HOME page
 ## Objectifs
 ### Minimals
