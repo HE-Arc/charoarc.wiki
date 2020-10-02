@@ -5,9 +5,13 @@ _todo_
 _todo_
 ## Schéma
 _todo_
+## Fonctionnalités
+### Minimals
+### Visés
+### Supplémentaires
 ## Objectifs
-_todo_
-### Objectifs secondaire
-_todo_
+### Minimals
+### Visés
+### Supplémentaires
 ## Dates
 _todo_
