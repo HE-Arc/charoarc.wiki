@@ -2,7 +2,7 @@
 ## Description
 Création d'un site de rencontre de type "Tinder like". 
 ## Maquettes
-_todo_
+![tota](https://user-images.githubusercontent.com/58430274/95523161-3ad6ca00-09ce-11eb-83e0-ad89900d7f2b.png)
 ## Schéma
 ![Toto](https://user-images.githubusercontent.com/58430274/95514219-dc085500-09bb-11eb-8471-6fc06e871300.png)
 ## Fonctionnalités
