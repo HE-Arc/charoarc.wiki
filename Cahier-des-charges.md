@@ -4,7 +4,7 @@ Création d'un site de rencontre de type "Tinder like".
 ## Maquettes
 _todo_
 ## Schéma
-![toto](U:\devWeb\CharoArc\SchemaBDDcharoArc)
+![Toto](https://user-images.githubusercontent.com/58430274/95514219-dc085500-09bb-11eb-8471-6fc06e871300.png)
 ## Fonctionnalités
 ### Minimals
 * Créé un profil d'une personne
