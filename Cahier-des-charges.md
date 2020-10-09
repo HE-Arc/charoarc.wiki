@@ -1,6 +1,6 @@
 # Cahier des charges
 
-## Fonctionnalités
+## Objectifs
 ### Minimum
 * Créer un profil d'une personne
 * Une page Like/Dislike (la HOME page du projet)
@@ -11,11 +11,7 @@
 ### Supplémentaires
 * Ajout d'une description de la personne pour ne pas se focaliser que sur l'image lors du choix de sa prochaine proie
 * Plusieurs photos pour le profil dans la HOME page
-## Objectifs
-### Minimales
 
-### Visés
-### Supplémentaires
 ## Dates
 _todo_
 
