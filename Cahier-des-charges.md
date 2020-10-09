@@ -1,7 +1,7 @@
 # Cahier des charges
 
 ## Fonctionnalités
-### Minimals
+### Minimum
 * Créé un profil d'une personne
 * Une page Like/Dislike (la HOME page du projet)
 * La visualisation des matchs potentiels
