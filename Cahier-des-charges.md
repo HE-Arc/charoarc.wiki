@@ -12,8 +12,9 @@
 * Ajout d'une description de la personne pour ne pas se focaliser que sur l'image lors du choix de sa prochaine proie
 * Plusieurs photos pour le profil dans la HOME page
 
-## Dates
-_todo_
+## Planification 
+### Diagramme de Gantt
+__todo__
 
 ## Description
 Création d'un site de rencontre de type "Tinder like". 
@@ -24,5 +25,3 @@ Création d'un site de rencontre de type "Tinder like".
 ## Schéma
 ![Toto](https://user-images.githubusercontent.com/58430274/95514219-dc085500-09bb-11eb-8471-6fc06e871300.png)
 
-## Planification 
-### Diagramme de Gantt
