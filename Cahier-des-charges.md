@@ -2,15 +2,15 @@
 
 ## Fonctionnalités
 ### Minimum
-* Créé un profil d'une personne
+* Créer un profil d'une personne
 * Une page Like/Dislike (la HOME page du projet)
 * La visualisation des matchs potentiels
 ### Visés
-* Une page de settings, afin de modifier le profile de la personne
+* Une page de settings, afin de modifier le profil de l'utilisateur
 * Une page de login
 ### Supplémentaires
 * Ajout d'une description de la personne pour ne pas se focaliser que sur l'image lors du choix de sa prochaine proie
-* Plusieurs photos pour le profile dans la HOME page
+* Plusieurs photos pour le profil dans la HOME page
 ## Objectifs
 ### Minimales
 
