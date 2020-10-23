@@ -5,10 +5,10 @@
 
 19.10.2020
 ----------
-* Création de la base de donnée charoarc
-* Création d'une Class qui permet de créé la DB avec `php artisan migrate` ou de supprimer avec `php artisan migrate:reset`
-* Création d'une Class permettant de peupler la DB avec des valeurs pseudo aléatoir avec `php artisan db:seed --class=InitPersonSeeder`
-* Une route pour accéder à la page /public/person qui liste tous les users sur un page
+* Création de la base de donnée charoarc sur `phpmyadmin`
+* Création d'une Class qui permet de créé une table avec `php artisan migrate` ou de supprimer avec `php artisan migrate:reset`
+* Création d'une Class permettant de peupler la table avec des valeurs pseudo aléatoires avec `php artisan db:seed --class=InitPersonSeeder`
+* Une route pour accéder à la page /public/person qui liste tous les personnes sur un page
 
 
 18.10.2020
