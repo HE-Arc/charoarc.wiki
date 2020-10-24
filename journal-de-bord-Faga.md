@@ -1,7 +1,12 @@
+24.10.2020
+----------
+* Résolution du problème avec nodejs et npm... en redémarrant les machines wsl+physique.
+* Apprentissage jetstream livewire
 23.10.2020
 ----------
-* Lecture de jetstream
-* 
+* Lecture de la doc jetstream
+* Installer jetstream livewire
+* Réflexion sur un problème avec nodejs et npm. 
 
 19.10.2020
 ----------
