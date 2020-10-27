@@ -1,3 +1,9 @@
+27.10.2020
+----------
+* Le register+login+dashboard fonctionne, on peut ajouter un user dans la DB se connecter et arriver sur sa page profile
+* Modification de la class create user pour ajouter les attributs "gender" + "interressedBy" pour voir si tout fonctionne
+
+
 24.10.2020
 ----------
 * Résolution du problème avec nodejs et npm... en redémarrant les machines wsl+physique.
