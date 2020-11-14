@@ -15,9 +15,13 @@ Avancement planification => abandon de gantt project, donc gantt refais sur exce
 # 13-14.11.2020
 
 Réalisation model BDD
+
 avancement réalisation model match
+
 Mise en place de la bdd
+
 Mise en place de lien entre les pages login/register
+
 Mise en place des migrations users
 
 
