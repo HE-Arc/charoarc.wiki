@@ -6,7 +6,9 @@
 * Mise en place de breeze et configuration
 * UserController et ses fonctions
 * une VIEW profile et ses redirections
+* prise en main de bootstrap
 * Mise en place du CRUD pour USER, mais pas fini
+
 
 27.10.2020
 ----------
