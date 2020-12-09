@@ -1,4 +1,4 @@
 links
 
 
-[[images/default.PNG]]
+[[images/default.png]]
