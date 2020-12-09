@@ -4,6 +4,7 @@ de x à 09.12.20
 * Mise en place d'un stockage d'image
 * Mise en place un choix d'un genre
 * Valider les requêtes de usersController
+* merge de reviewVisinand et matchs
 
 14.11.2020 au 16.11.20
 ----------------------
