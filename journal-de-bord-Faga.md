@@ -1,3 +1,23 @@
+de x à 09.12.20
+---------------
+* Mise en place de la page profile
+* Mise en place d'un stockage d'image
+* Mise en place un choix d'un genre
+* Valider les requêtes de usersController
+* merge de reviewVisinand et matchs
+
+14.11.2020 au 16.11.20
+----------------------
+* Remise à zéro du projet
+* Création du projet
+* Ajout d'un scaffolding plus simple que jetstream, il s'agit de breeze
+* Mise en place de breeze et configuration
+* UserController et ses fonctions
+* une VIEW profile et ses redirections
+* prise en main de bootstrap
+* Mise en place du CRUD pour USER, mais pas fini
+
+
 27.10.2020
 ----------
 * Le register+login+dashboard fonctionne, on peut ajouter un user dans la DB se connecter et arriver sur sa page profile

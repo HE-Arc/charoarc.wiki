@@ -2,18 +2,14 @@
 
 ## Objectifs
 ### Minimum
-* Créer un profil d'une personne
-* Une page Like/Dislike (la HOME page du projet)
+* Créer un profil d'une personne/page de login (système connexion)
+* Une page Like/Dislike/affichages des matchs (la HOME page du projet)
+* page du détail d'un match
 * Une page de settings, afin de modifier le profil de l'utilisateur
-* Une page de login
 
 ### Supplémentaires
 * Ajout d'une description de la personne pour ne pas se focaliser que sur l'image lors du choix de sa prochaine proie
 * Plusieurs photos pour le profil dans la HOME page
-
-## Planification 
-### Diagramme de Gantt
-__todo__
 
 ## Description
 Création d'un site de rencontre de type "Tinder like". 
