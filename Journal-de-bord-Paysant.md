@@ -20,6 +20,14 @@ tri des matchs par statut et date
 
 affichage des matchs par groupe (valide,en attente,refusés)+liste affichage dynamique
 
+mise en place couleur/personalisation du site
+
+mise en place page pour supprimer un dislike
+
+mise en place du numéro de téléphone utilisateur (sans confirmation)
+
+
+
 
 # 13-14.11.2020
 
