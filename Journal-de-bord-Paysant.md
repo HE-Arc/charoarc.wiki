@@ -26,3 +26,28 @@ Mise en place des migrations users
 
 
 
+# 15 nov - 14 dec 
+
+page de match (visuel/structure/fonctionnement)
+
+gestion des matchs (modele,controller, nouveau match dans page acceuil, vue d'un match en detail)
+
+logo application
+
+mise en forme de la vue profile
+
+confirmation mot de passe courant pour modifier mdp
+
+ajout de la verification d'email
+
+personalisation des vue login/register/email link confirm
+
+revue de langue anglaise dans les vues 
+
+tri des matchs par statut et date
+
+affichage des matchs par groupe (valide,en attente,refusés)+liste affichage dynamique
+
+
+
+
