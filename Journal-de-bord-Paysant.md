@@ -2,7 +2,7 @@
 
 page de match (visuel/structure/fonctionnement)
 
-gestion des matchs (modele,controller, nouveau match dans page acceuil, vue d'un match en detail)
+gestion des matchs (modele,controller, nouveau match dans page acceuil, mise a jour d'un match existant, trouver un match compatible, vue d'un match en detail)
 
 logo application
 
